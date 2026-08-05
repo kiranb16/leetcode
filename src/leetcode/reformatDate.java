@@ -5,7 +5,7 @@ import java.util.Map;
 
 public class reformatDate {
     public static void main(String[] args) {
-        String date = "20th Oct 2052";
+        String date = "2th Oct 2052";
         String formattedDate = formatDate(date);
         System.out.println(formattedDate); // Output: 2052-10-20
     }
