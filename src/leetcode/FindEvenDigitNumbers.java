@@ -1,0 +1,30 @@
+package leetcode;
+
+public class FindEvenDigitNumbers {
+
+    public static void main(String[] args) {
+        int [] arr={123,23, 3456, 56, 2};
+        System.out.println(checkEvenDigitNumber(arr));
+
+    }
+
+    public static int checkEvenDigitNumber(int [] nums){
+        int count=0;
+        for(int i=0; i<nums.length; i++){
+             int digit=0;
+            int num= nums[i];
+
+            while(num!=0){
+                num= num/10;
+                digit++;
+            }
+
+            if(digit/2==0){
+                count++;
+            }
+        }
+        return count;
+    }
+}
+
+
